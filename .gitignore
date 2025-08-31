@@ -1,0 +1,24 @@
+# Virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Model weights (too large for GitHub)
+*.pt
+
+# Logs and data
+*.log
+runs/
+data/
+*.cache
+
+# OS / IDE junk
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
